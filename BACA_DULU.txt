@@ -1,0 +1,10 @@
+ST_DBSCAN_RIAU_ADAPTIVE_NSGAII_FIXED.ipynb : notebook asli dengan dua perbaikan
+  1. waktu diubah ke nanodetik sebelum ambang 36 jam dipakai (Pandas 3 menyimpan mikrodetik)
+  2. FIRMS type 2 (statis) dan type 3 (lepas pantai) dibuang
+Taruh di folder NASAFIRMS lalu Run All. Sudah diuji sampai tahap data optimasi: 597 klaster, 7.951 noise, K = 60.
+Silhouette di notebook memakai sampel dan skala 0,5 km; angka di naskah (0,650) memakai semua hotspot berklaster dan skala 1 km (an.py).
+an.py, full.py, ex.py, reg.py, figs.py : analisis tambahan naskah (pembanding, ILP, 500 generasi, kabupaten, gambar). Path di dalamnya perlu disesuaikan.
+hasil/O.json : semua angka yang dipakai di naskah.
+hasil/hotspot_untuk_QGIS.csv : hotspot dengan nomor klaster (-1 = noise) dan status prioritas, bisa langsung dimuat ke QGIS.
+cek_ulang.py : hitung ulang klaster dan cakupan dari data mentah FIRMS (kode terpisah dari notebook).
+validasi_gee.py : perbandingan klaster dengan MCD64A1 dan Global Peatland Map 2.0 (Tabel 7). Masukan .tif diekspor dari Google Earth Engine.
