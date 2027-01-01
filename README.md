@@ -1,6 +1,4 @@
-# Prioritization of Fire Hotspot Clusters in Riau, Indonesia
-
-Code and derived results for the article **"Multi-Objective Prioritization of Spatiotemporal Fire Hotspot Clusters in Riau Province Using ST-DBSCAN and NSGA-II"**.
+# Fire Hotspot Clusters in Riau Province 
 
 **Authors:** Shellomitha Sulvana Dewi, Aghasi Yanda Wafa Azizah, Ryan Londhut Nathaniel, Yuliani Puji Astuti
 
